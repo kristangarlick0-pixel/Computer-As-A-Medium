@@ -1,2 +1,2 @@
 # Computer-As-A-Medium
-
+For this week I didn't submit a completion but for the most part I was mainly focused on finishing the final project. I was able to complete a double damage power up that has a sound effect associated with its activation. I also adjusted the movement with the enemies and made them more aggressive and notice the player quicker. For this I didn't use anything that would need to be credited just a basic sphere and a neon blue material. For the other I just added a script that changed the enemy behavior I used google and the unity course for direction on this
